@@ -6,7 +6,7 @@ from google.colab import userdata
 bot = telebot.TeleBot(userdata.get("BOT_TOKEN"))
 
 OWNER_ID = 123456789   # впиши свой рабочий id
-PRESENTATION = "/12"
+PRESENTATION = "/content/presentation.pdf"
 
 ECONOM = (
     "Тариф «Эконом» — 500 000 тг в месяц.\n"
